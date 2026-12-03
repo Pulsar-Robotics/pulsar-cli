@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pulsar-robotics-cli"
+version = "0.2.0"
+description = "Pulsar S1 diagnostics and session tools, backed by the S1 Python SDK"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Pulsar-Robotics/pulsar-cli"
+Issues = "https://github.com/Pulsar-Robotics/pulsar-cli/issues"
+
+[project.scripts]
+pulsar = "pulsar_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

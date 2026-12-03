@@ -1,0 +1,1 @@
+This is a local phase recipe for the SDK's readonly phase. Check readiness and the exact installed SDK phase options before starting it. Resources are included in the archive for inspection; the CLI does not upload them to the robot.

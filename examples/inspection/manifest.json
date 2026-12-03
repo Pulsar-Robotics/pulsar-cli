@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "name": "inspection",
+  "version": "0.1.0",
+  "phase": "readonly",
+  "options": {}
+}

@@ -4,11 +4,11 @@ A developer CLI for S1 bundles, phase execution, diagnostics, telemetry and sess
 
 ![Pulsar CLI workflow: prepare, connect, execute and observe.](docs/images/pulsar-cli-workflow.png)
 
-*Fig. 1 — Prepare, connect, execute and observe with Pulsar CLI.*
+*Fig. 1: Prepare, connect, execute and observe with Pulsar CLI.*
 
 Status: implemented against the SDK 0.1.0 manual shared on Slack. Tests use SDK contract doubles. The real SDK source/release is not available in this workspace, so SDK integration and robot validation are still pending. This package does not include or reimplement the robot transport.
 
-SDK maintainers: follow the [integration test guide](docs/SDK_TESTING.md), starting with the upstream fake agent. A ready-to-compile recipe is included in [examples/inspection](examples/inspection/manifest.json).
+SDK maintainers: follow the [integration test guide](docs/SDK_TESTING.md), starting with the upstream fake agent. A recipe ready to compile is included in [examples/inspection](examples/inspection/manifest.json).
 
 ## Pulsar workflow
 
@@ -33,7 +33,7 @@ Edit `inspection/manifest.json` to configure the recipe:
 }
 ```
 
-Validation checks the local schema and files, not robot readiness or phase-specific options. Only `manifest.json` and `resources/` are packaged. Archives include SHA-256 checksums, reject duplicate/traversing paths and have a 32 MiB payload limit. Checksums detect corruption; archives are not signed. Resources are packaged for sharing and inspection; they are not uploaded or executed by `execution start`.
+Validation checks the local schema and files, not robot readiness or options specific to each phase. Only `manifest.json` and `resources/` are packaged. Archives include SHA256 checksums, reject duplicate/traversing paths and have a 32 MiB payload limit. Checksums detect corruption; archives are not signed. Resources are packaged for sharing and inspection; they are not uploaded or executed by `execution start`.
 
 With the SDK installed and a dedicated pairing file:
 
@@ -50,7 +50,7 @@ pulsar logout lab
 
 `login` verifies the SDK connection and saves a reference to the pairing file under `~/.pulsar/profiles/`; it does not copy the pairing secret. Use `--profile NAME` explicitly. `PULSAR_CONFIG_DIR` overrides the config directory. `logout` only removes that local reference; it does not revoke robot credentials or disconnect other processes.
 
-`execution start --phase NAME --options options.json` also supports direct phase invocation. It stays connected until the SDK reports phase completion, with a default 180-second maximum attached runtime. On timeout or Ctrl-C it requests phase stop before closing the connection. Stop requests are not confirmation that the robot has physically stopped. The CLI does not arm the velocity gate or send velocity commands; starting an SDK phase can nevertheless actuate the robot. Phase options and readiness remain enforced by the robot. There is no detached execution mode.
+`execution start --phase NAME --options options.json` also supports direct phase invocation. It stays connected until the SDK reports phase completion, with a default maximum attached runtime of 180 seconds. On timeout or Ctrl+C it requests phase stop before closing the connection. Stop requests are not confirmation that the robot has physically stopped. The CLI does not arm the velocity gate or send velocity commands; starting an SDK phase can nevertheless actuate the robot. Phase options and readiness remain enforced by the robot. There is no detached execution mode.
 
 `execution trace` polls live status and emits NDJSON. `execution stop` sends the documented quit request; it is not an emergency stop.
 
@@ -96,9 +96,9 @@ pulsar journal recording.bin --csv recording.csv
 
 Output is JSON (indented by default; compact with `--json`). Watch emits NDJSON with fresh sequence numbers only and fails if telemetry stops arriving. Unknown numeric values become JSON `null`. Credential fields and pairing URLs are redacted; arbitrary SDK exception text is not printed.
 
-Downloads verify the SHA-256 checksum and byte count before creating the destination, and refuse to overwrite existing files. CSV exports also refuse existing destinations.
+Downloads verify the SHA256 checksum and byte count before creating the destination, and refuse to overwrite existing files. CSV exports also refuse existing destinations.
 
-## SDK stand-in
+## SDK test agent
 
 Once the SDK is installed:
 
@@ -107,7 +107,7 @@ pulsar --fake robot status
 pulsar --fake robot watch --count 3
 ```
 
-This starts the upstream protocol stand-in, not a physics simulation. The CLI closes its connection and stand-in on completion or interruption. `--model p1_v4` or `--model p1_v4_noarms` enforces a model match. `--timeout 15` controls connection/query and fresh-telemetry timeouts.
+This starts the upstream protocol test agent, not a physics simulation. The CLI closes its connection and test agent on completion or interruption. `--model p1_v4` or `--model p1_v4_noarms` enforces a model match. `--timeout 15` controls connection/query and timeouts for fresh telemetry.
 
 ## Development
 
@@ -117,7 +117,7 @@ python -m unittest discover -s tests -v
 
 Exit codes: 0 success, 2 invalid input/local file error, 3 missing SDK, 4 connection/SDK/telemetry failure, 5 download verification failure, 6 unsupported SDK capability, 130 interrupted. Argument syntax errors follow argparse's standard text output and exit code 2.
 
-Reference: the team-provided S1 ROS 2 SDK manual, version 0.1.0. Request the SDK release and its documentation from Pulsar. The existing SDK CLI already provides `probe`, `echo`, `fake-agent` and `journal`; this package adds a structured operator command surface.
+Reference: the S1 ROS 2 SDK manual provided by the team, version 0.1.0. Request the SDK release and its documentation from Pulsar. The existing SDK CLI already provides `probe`, `echo`, `fake-agent` and `journal`; this package adds a structured operator command surface.
 
 
 License: MIT for this CLI. The upstream SDK is distributed separately under its own terms.

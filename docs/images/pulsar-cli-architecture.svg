@@ -4,10 +4,9 @@
 <rect width="1800" height="760" fill="#000000"/>
 <text x="900" y="70.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="middle">P U L S A R</text>
 <text x="900" y="152.0" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="700" text-anchor="middle">CLI architecture</text>
-<text x="900" y="202.0" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="middle">How commands and robot data travel.</text>
 <rect x="274.0" y="324.0" width="12" height="12" fill="#EAFF35"/>
 <text x="280" y="277.2" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="400" text-anchor="middle">Pulsar CLI</text>
-<text x="280" y="453.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Developer commands</text>
+<text x="280" y="453.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle"></text>
 <rect x="894.0" y="324.0" width="12" height="12" fill="#EAFF35"/>
 <text x="900" y="277.2" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="400" text-anchor="middle">Pulsar SDK</text>
 <text x="900" y="453.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Connection, lease and command gate</text>
@@ -33,9 +32,9 @@
 <line x1="60" y1="512" x2="1740" y2="512" stroke="#61655D" stroke-width="2"/>
 <text x="60" y="560.0" fill="#EAFF35" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">ON YOUR COMPUTER</text>
 <text x="60" y="609.6" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" text-anchor="start">Bundle preparation</text>
-<text x="60" y="646.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Create, validate and compile phase recipes.</text>
+<text x="60" y="646.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Compile phase recipes.</text>
 <text x="960" y="609.6" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" text-anchor="start">Session inspection</text>
-<text x="960" y="646.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Read a downloaded journal and export CSV.</text>
+<text x="960" y="646.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Export journals to CSV.</text>
 <line x1="60" y1="684" x2="1740" y2="684" stroke="#61655D" stroke-width="2"/>
 <rect x="64.0" y="718.0" width="12" height="12" fill="#F2BD70"/>
 <text x="92" y="727.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">SDK + S1 integration validation pending</text>

@@ -4,7 +4,6 @@
 <rect width="1800" height="760" fill="#000000"/>
 <text x="900" y="70.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="middle">P U L S A R</text>
 <text x="900" y="152.0" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="700" text-anchor="middle">CLI workflow</text>
-<text x="900" y="202.0" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="middle">One terminal. Prepare, run and inspect S1 phases.</text>
 <line x1="900" y1="230" x2="900" y2="262" stroke="#61655D" stroke-width="2"/>
 <rect x="894.0" y="224.0" width="12" height="12" fill="#EAFF35"/>
 <line x1="240" y1="262" x2="1560" y2="262" stroke="#61655D" stroke-width="2"/>
@@ -18,7 +17,7 @@
 <line x1="60" y1="481" x2="82" y2="481" stroke="#61655D" stroke-width="2"/>
 <text x="94" y="487.4" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">bundle compile / info</text>
 <text x="60" y="552.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Versioned phase recipe</text>
-<text x="60" y="586.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Built locally, without a robot</text>
+<text x="60" y="586.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Built locally</text>
 <line x1="680" y1="262" x2="680" y2="298" stroke="#61655D" stroke-width="2"/>
 <rect x="674.0" y="292.0" width="12" height="12" fill="#EAFF35"/>
 <text x="680" y="353.2" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="400" text-anchor="middle">Connect</text>
@@ -29,7 +28,6 @@
 <line x1="500" y1="481" x2="522" y2="481" stroke="#61655D" stroke-width="2"/>
 <text x="534" y="487.4" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">robot readiness</text>
 <text x="500" y="552.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Pairing file and profile</text>
-<text x="500" y="586.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Check the robot before starting</text>
 <line x1="1120" y1="262" x2="1120" y2="298" stroke="#61655D" stroke-width="2"/>
 <rect x="1114.0" y="292.0" width="12" height="12" fill="#EAFF35"/>
 <text x="1120" y="353.2" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="400" text-anchor="middle">Execute</text>
@@ -50,8 +48,7 @@
 <text x="1414" y="439.4" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">robot watch / log</text>
 <line x1="1380" y1="481" x2="1402" y2="481" stroke="#61655D" stroke-width="2"/>
 <text x="1414" y="487.4" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">sessions list / files / fetch</text>
-<text x="1380" y="552.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Inspect telemetry and logs</text>
-<text x="1380" y="586.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Download session records</text>
+<text x="1380" y="552.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Download session records</text>
 <line x1="60" y1="635" x2="1740" y2="635" stroke="#61655D" stroke-width="2"/>
 <rect x="64.0" y="672.0" width="12" height="12" fill="#EAFF35"/>
 <text x="92" y="681.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Local tools tested</text>

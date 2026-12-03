@@ -4,11 +4,7 @@ A developer CLI for S1 bundles, phase execution, diagnostics, telemetry and sess
 
 ![Pulsar CLI workflow: prepare, connect, execute and observe.](docs/images/pulsar-cli-workflow.png)
 
-[Workflow vector diagram](docs/images/pulsar-cli-workflow.svg)
-
-![Pulsar CLI architecture: commands and robot data pass through the Pulsar SDK between the CLI and S1.](docs/images/pulsar-cli-architecture.png)
-
-[Architecture vector diagram](docs/images/pulsar-cli-architecture.svg)
+*Fig. 1 — Prepare, connect, execute and observe with Pulsar CLI.*
 
 Status: implemented against the SDK 0.1.0 manual shared on Slack. Tests use SDK contract doubles. The real SDK source/release is not available in this workspace, so SDK integration and robot validation are still pending. This package does not include or reimplement the robot transport.
 

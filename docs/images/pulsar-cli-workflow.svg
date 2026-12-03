@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1080" viewBox="0 0 1800 1080" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="760" viewBox="0 0 1800 760" role="img" aria-labelledby="title desc">
 <title id="title">Pulsar CLI workflow</title>
 <desc id="desc">Prepare a local phase recipe, connect to S1, execute a phase and observe results. Robot commands use the Pulsar SDK. Local tools are tested; real SDK and S1 validation remain pending. Bundle deployment is not available.</desc>
-<rect width="1800" height="1080" fill="#000000"/>
+<rect width="1800" height="760" fill="#000000"/>
 <text x="900" y="70.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="middle">P U L S A R</text>
-<text x="900" y="152.0" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="700" text-anchor="middle">CLI</text>
+<text x="900" y="152.0" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="700" text-anchor="middle">CLI workflow</text>
 <text x="900" y="202.0" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="middle">One terminal. Prepare, run and inspect S1 phases.</text>
 <line x1="900" y1="230" x2="900" y2="262" stroke="#61655D" stroke-width="2"/>
 <rect x="894.0" y="224.0" width="12" height="12" fill="#EAFF35"/>
@@ -52,31 +52,13 @@
 <text x="1414" y="487.4" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="start">sessions list / files / fetch</text>
 <text x="1380" y="552.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Inspect telemetry and logs</text>
 <text x="1380" y="586.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start">Download session records</text>
-<line x1="60" y1="620" x2="1740" y2="620" stroke="#61655D" stroke-width="2"/>
-<text x="60" y="670.0" fill="#EAFF35" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">HOW COMMANDS REACH S1</text>
-<rect x="274.0" y="722.0" width="12" height="12" fill="#EAFF35"/>
-<text x="280" y="783.6" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle">Pulsar CLI</text>
-<text x="280" y="826.8" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Developer commands</text>
-<rect x="894.0" y="722.0" width="12" height="12" fill="#EAFF35"/>
-<text x="900" y="783.6" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle">Pulsar SDK</text>
-<text x="900" y="826.8" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Connection, lease and command gate</text>
-<rect x="1514.0" y="722.0" width="12" height="12" fill="#EAFF35"/>
-<text x="1520" y="783.6" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="400" text-anchor="middle">S1</text>
-<text x="1520" y="826.8" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Onboard runtime and phases</text>
-<line x1="292" y1="728" x2="888" y2="728" stroke="#61655D" stroke-width="2"/>
-<line x1="912" y1="728" x2="1508" y2="728" stroke="#61655D" stroke-width="2"/>
-<line x1="879" y1="722" x2="888" y2="728" stroke="#61655D" stroke-width="2"/>
-<line x1="879" y1="734" x2="888" y2="728" stroke="#61655D" stroke-width="2"/>
-<line x1="1499" y1="722" x2="1508" y2="728" stroke="#61655D" stroke-width="2"/>
-<line x1="1499" y1="734" x2="1508" y2="728" stroke="#61655D" stroke-width="2"/>
-<text x="900" y="882.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Session files can also be inspected locally with journal --csv.</text>
-<line x1="60" y1="930" x2="1740" y2="930" stroke="#61655D" stroke-width="2"/>
-<rect x="64.0" y="968.0" width="12" height="12" fill="#EAFF35"/>
-<text x="92" y="977.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Local tools tested</text>
-<rect x="524.0" y="968.0" width="12" height="12" fill="#F2BD70"/>
-<text x="552" y="977.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">SDK + S1 validation pending</text>
-<rect x="1184.0" y="968.0" width="12" height="12" fill="#61655D"/>
-<text x="1212" y="977.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Robot bundle installation unavailable</text>
-<text x="60" y="1041.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">PULSAR CLI  /  v0.2</text>
-<text x="1740" y="1041.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="end">pulsar-robotics.com</text>
+<line x1="60" y1="635" x2="1740" y2="635" stroke="#61655D" stroke-width="2"/>
+<rect x="64.0" y="672.0" width="12" height="12" fill="#EAFF35"/>
+<text x="92" y="681.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Local tools tested</text>
+<rect x="524.0" y="672.0" width="12" height="12" fill="#F2BD70"/>
+<text x="552" y="681.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">SDK + S1 validation pending</text>
+<rect x="1184.0" y="672.0" width="12" height="12" fill="#61655D"/>
+<text x="1212" y="681.8" fill="#F5F5ED" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Robot bundle installation unavailable</text>
+<text x="60" y="734.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">PULSAR CLI  /  v0.2</text>
+<text x="1740" y="734.6" fill="#AFB3A9" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="end">pulsar-robotics.com</text>
 </svg>

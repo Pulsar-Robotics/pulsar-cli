@@ -2,6 +2,10 @@
 
 A developer CLI for S1 bundles, phase execution, diagnostics, telemetry and session downloads, using the existing S1 Python SDK. Python 3.10+; ROS is not required.
 
+![Pulsar CLI: prepare, connect, execute and observe, using the Pulsar SDK to communicate with S1.](docs/images/pulsar-cli-workflow.png)
+
+[Vector diagram](docs/images/pulsar-cli-workflow.svg)
+
 Status: implemented against the SDK 0.1.0 manual shared on Slack. Tests use SDK contract doubles. The real SDK source/release is not available in this workspace, so SDK integration and robot validation are still pending. This package does not include or reimplement the robot transport.
 
 SDK maintainers: follow the [integration test guide](docs/SDK_TESTING.md), starting with the upstream fake agent. A ready-to-compile recipe is included in [examples/inspection](examples/inspection/manifest.json).
